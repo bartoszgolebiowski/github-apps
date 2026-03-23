@@ -1,0 +1,9 @@
+organization: apps-org-provisioner
+
+repositories:
+  - name: api-service
+    description: Backend API service
+    private: true
+    autoInit: true
+    members:
+      - username: bartoszgolebiowski
